@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dat-lanh-resort.vercel.app/sitemap.xml

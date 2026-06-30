@@ -34,6 +34,8 @@
   const header = $('.site-header');
   const mobileMenuButton = $('.mobile-menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
+  const mobileMenuPanel = $('.mobile-menu-panel');
+  const mobileMenuCloseButtons = $$('[data-mobile-menu-close]');
   const roomFilterButtons = $$('[data-room-filter]');
   const roomCards = $$('[data-room-cats]');
   const galleryFilterButtons = $$('[data-gallery-filter]');
@@ -42,32 +44,75 @@
   const matcherCards = $$('.matcher-card');
   const bookingForm = document.getElementById('booking-form');
   const bookingNote = document.getElementById('booking-note');
+  const consultBookingForm = document.getElementById('consult-booking-form');
+  const consultBookingNote = document.getElementById('consult-booking-note');
 
   /* =========================================================
      02. Mobile Menu
   ========================================================= */
+  const focusableSelector = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
   const closeMobileMenu = () => {
     if (!mobileMenuButton || !mobileMenu) return;
     mobileMenuButton.setAttribute('aria-expanded', 'false');
+    mobileMenu.setAttribute('aria-hidden', 'true');
     mobileMenu.hidden = true;
+    document.body.classList.remove('is-mobile-menu-open');
   };
 
   if (mobileMenuButton && mobileMenu) {
+    const openMobileMenu = () => {
+      mobileMenuButton.setAttribute('aria-expanded', 'true');
+      mobileMenu.hidden = false;
+      mobileMenu.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('is-mobile-menu-open');
+      window.requestAnimationFrame(() => {
+        const closeButton = mobileMenu.querySelector('.mobile-menu-close');
+        closeButton?.focus();
+      });
+    };
+
     mobileMenuButton.addEventListener('click', () => {
       const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
-      mobileMenuButton.setAttribute('aria-expanded', String(!expanded));
-      mobileMenu.hidden = expanded;
+      if (expanded) closeMobileMenu();
+      else openMobileMenu();
     });
 
     mobileMenu.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', closeMobileMenu);
     });
 
+    mobileMenuCloseButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        closeMobileMenu();
+        mobileMenuButton.focus();
+      });
+    });
+
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && !mobileMenu.hidden) {
         closeMobileMenu();
         mobileMenuButton.focus();
+        return;
       }
+
+      if (event.key === 'Tab' && !mobileMenu.hidden && mobileMenuPanel) {
+        const focusable = $$(focusableSelector, mobileMenuPanel).filter((node) => node.offsetParent !== null);
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 960 && !mobileMenu.hidden) closeMobileMenu();
     });
   }
 
@@ -200,6 +245,35 @@
         behavior: prefersReducedMotion ? 'auto' : 'smooth',
         block: 'start',
       });
+    });
+  }
+
+  if (consultBookingForm && consultBookingNote) {
+    consultBookingForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const data = new FormData(consultBookingForm);
+      const fullname = String(data.get('fullname') || '').trim();
+      const phone = String(data.get('phone') || '').trim();
+      const phoneDigits = phone.replace(/\D/g, '');
+
+      consultBookingNote.classList.remove('is-warning', 'is-success');
+
+      if (fullname.length < 2) {
+        consultBookingNote.textContent = 'Vui lòng nhập họ tên để resort có thể tư vấn đúng nhu cầu.';
+        consultBookingNote.classList.add('is-warning');
+        consultBookingForm.querySelector('[name="fullname"]')?.focus();
+        return;
+      }
+
+      if (phoneDigits.length < 8) {
+        consultBookingNote.textContent = 'Vui lòng nhập số điện thoại hợp lệ để resort có thể liên hệ lại.';
+        consultBookingNote.classList.add('is-warning');
+        consultBookingForm.querySelector('[name="phone"]')?.focus();
+        return;
+      }
+
+      consultBookingNote.textContent = 'Cảm ơn bạn. Vui lòng gọi hotline 0912.572.271 để xác nhận nhanh nhất.';
+      consultBookingNote.classList.add('is-success');
     });
   }
 

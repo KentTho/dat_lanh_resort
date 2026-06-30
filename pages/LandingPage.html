@@ -3,12 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đất Lành Resort</title>
-    <meta name="description" content="Đất Lành Resort — khu nghỉ dưỡng biển tại La Gi, Bình Thuận với không gian xanh, hồ bơi ngoài trời và 7 hạng phòng cho gia đình và cặp đôi." />
+    <title>Đất Lành Resort La Gi | Nghỉ dưỡng biển Bình Thuận</title>
+    <meta name="description" content="Đặt phòng Đất Lành Resort tại La Gi, Bình Thuận với phòng hướng vườn, bungalow gần biển, hồ bơi, sân tennis và nhà hàng địa phương." />
+    <link rel="canonical" href="https://dat-lanh-resort.vercel.app/" />
+    <meta property="og:title" content="Đất Lành Resort La Gi | Nghỉ dưỡng biển Bình Thuận" />
+    <meta property="og:description" content="Đặt phòng Đất Lành Resort tại La Gi, Bình Thuận với phòng hướng vườn, bungalow gần biển, hồ bơi, sân tennis và nhà hàng địa phương." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dat-lanh-resort.vercel.app/" />
+    <meta property="og:image" content="https://dat-lanh-resort.vercel.app/assets/image_2_faf8sm.png" />
+    <meta property="og:site_name" content="Đất Lành Resort" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Đất Lành Resort La Gi | Nghỉ dưỡng biển Bình Thuận" />
+    <meta name="twitter:description" content="Đặt phòng Đất Lành Resort tại La Gi, Bình Thuận với phòng hướng vườn, bungalow gần biển, hồ bơi, sân tennis và nhà hàng địa phương." />
+    <meta name="twitter:image" content="https://dat-lanh-resort.vercel.app/assets/image_2_faf8sm.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" />
     <link rel="stylesheet" href="../assets/css/landing-page.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LodgingBusiness",
+        "name": "Đất Lành Resort",
+        "url": "https://dat-lanh-resort.vercel.app/",
+        "image": "https://dat-lanh-resort.vercel.app/assets/image_2_faf8sm.png",
+        "telephone": "+84912572271",
+        "email": "info@datlanhresort.vn",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Lý Thái Tổ, Hiệp Tiến, Tân Tiến",
+          "addressLocality": "La Gi",
+          "addressRegion": "Bình Thuận",
+          "addressCountry": "VN"
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Hồ bơi ngoài trời",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Sân tennis",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Nhà hàng địa phương",
+            "value": true
+          }
+        ]
+      }
+    </script>
     <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer></script>
     <script src="../assets/js/landing-page.js" defer></script>
 </head>
@@ -40,17 +87,36 @@
         <i data-lucide="menu" aria-hidden="true"></i>
       </button>
     </div>
-    <div class="mobile-menu" id="mobile-menu" hidden>
-      <nav class="mobile-nav" aria-label="Điều hướng di động">
-        <a href="#trang-chu">Trang chủ</a>
-        <a href="#gioi-thieu">Giới thiệu</a>
-        <a href="#tien-ich">Tiện ích</a>
-        <a href="#phong-nghi">Phòng nghỉ</a>
-        <a href="#trai-nghiem">Trải nghiệm</a>
-        <a href="#am-thuc">Ẩm thực</a>
-        <a href="#vi-tri">Liên hệ</a>
-        <a href="tel:0912572271">Gọi đặt phòng</a>
-      </nav>
+    <div class="mobile-menu" id="mobile-menu" hidden aria-hidden="true">
+      <button class="mobile-menu-backdrop" type="button" data-mobile-menu-close aria-label="Đóng menu"></button>
+      <div class="mobile-menu-panel" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
+        <div class="mobile-menu-head">
+          <a class="mobile-menu-brand" href="#trang-chu" aria-label="Đất Lành Resort">
+            <img src="../assets/image_0_ddqa66.png" alt="Logo Đất Lành Resort" />
+          </a>
+          <button class="mobile-menu-close" type="button" data-mobile-menu-close aria-label="Đóng menu">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </div>
+        <p class="mobile-menu-kicker" id="mobile-menu-title">Đất Lành Resort · La Gi</p>
+        <nav class="mobile-nav" aria-label="Điều hướng di động">
+          <a href="#trang-chu">Trang chủ</a>
+          <a href="#gioi-thieu">Giới thiệu</a>
+          <a href="#tien-ich">Tiện ích</a>
+          <a href="#phong-nghi">Phòng nghỉ</a>
+          <a href="#trai-nghiem">Trải nghiệm</a>
+          <a href="#am-thuc">Ẩm thực</a>
+          <a href="#vi-tri">Liên hệ</a>
+        </nav>
+        <div class="mobile-menu-cta">
+          <a class="cta-primary" href="tel:0912572271">
+            <i data-lucide="phone-call" aria-hidden="true"></i>
+            Gọi đặt phòng
+          </a>
+          <a class="cta-secondary" href="#phong-nghi">Xem phòng nghỉ</a>
+          <p>Hotline 0912.572.271</p>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -634,16 +700,51 @@
     <section class="midcta-section" id="dat-phong">
       <div class="section-shell">
         <div class="midcta-panel" data-reveal>
-          <span class="section-chip section-chip-light">Đặt phòng</span>
-          <h2 class="text-balance">Lên kế hoạch cho kỳ nghỉ bên biển La Gi</h2>
-          <p>Chọn hạng phòng phù hợp và gọi một cuộc để chốt nhanh.</p>
-          <div class="midcta-actions">
-            <a class="cta-primary" href="#phong-nghi">Tìm phòng phù hợp</a>
-            <a class="cta-ghost cta-ghost-light" href="tel:0912572271">
-              <i data-lucide="phone-call" aria-hidden="true"></i>
-              Gọi 0912.572.271
-            </a>
+          <div class="midcta-copy">
+            <span class="section-chip section-chip-light">Đặt phòng</span>
+            <h2 class="text-balance">Gửi yêu cầu tư vấn kỳ nghỉ bên biển La Gi</h2>
+            <p>Form này chỉ ghi nhận nhu cầu trên trình duyệt. Để xác nhận nhanh nhất, vui lòng gọi hotline của resort.</p>
+            <div class="midcta-actions">
+              <a class="cta-primary" href="tel:0912572271">
+                <i data-lucide="phone-call" aria-hidden="true"></i>
+                Gọi 0912.572.271
+              </a>
+              <a class="cta-ghost cta-ghost-light" href="#phong-nghi">Xem hạng phòng</a>
+            </div>
           </div>
+          <!-- UI-only booking form: connect backend/CRM later -->
+          <form class="booking-request-form" id="consult-booking-form" novalidate>
+            <div class="booking-request-grid">
+              <label>
+                <span>Họ tên</span>
+                <input type="text" name="fullname" autocomplete="name" required placeholder="Nhập họ tên" />
+              </label>
+              <label>
+                <span>Số điện thoại</span>
+                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required placeholder="0912 572 271" />
+              </label>
+              <label>
+                <span>Ngày nhận phòng</span>
+                <input type="date" name="checkin" />
+              </label>
+              <label>
+                <span>Số khách</span>
+                <select name="guests">
+                  <option value="">Chọn số khách</option>
+                  <option>2 khách</option>
+                  <option>4 khách</option>
+                  <option>6 khách</option>
+                  <option>Nhóm gia đình</option>
+                </select>
+              </label>
+              <label class="booking-request-note">
+                <span>Ghi chú nhu cầu</span>
+                <textarea name="message" rows="4" placeholder="Ví dụ: phòng hướng vườn, gần biển, đi cùng gia đình..."></textarea>
+              </label>
+            </div>
+            <button class="cta-primary booking-request-submit" type="submit">Gửi yêu cầu tư vấn</button>
+            <p class="booking-request-status" id="consult-booking-note" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
@@ -713,7 +814,7 @@
     <!-- =========================================================
          SECTION 13 — Guest Moments / Testimonials-safe
     ========================================================= -->
-    <!-- Replace with real guest testimonials when available -->
+    <!-- Replace this area with verified guest reviews when available -->
     <section class="moments-section section-shell" id="khoanh-khac">
       <div class="moments-inner" data-moments>
         <span class="section-chip">Khoảnh khắc đáng nhớ</span>
@@ -722,6 +823,23 @@
         </blockquote>
         <!-- Các câu dưới là thông điệp thương hiệu (brand-safe), KHÔNG phải review khách thật. -->
         <div class="moments-dots" data-moments-dots aria-hidden="true"></div>
+        <div class="trust-safe-panel" data-reveal>
+          <p class="trust-safe-note">Đánh giá thực tế từ khách hàng sẽ được cập nhật khi resort cung cấp dữ liệu xác minh.</p>
+          <div class="trust-safe-grid" aria-label="Lý do khách chọn Đất Lành Resort">
+            <div>
+              <strong>7 hạng phòng</strong>
+              <span>Giá phòng và lựa chọn lưu trú được trình bày rõ trong trang.</span>
+            </div>
+            <div>
+              <strong>Tiện ích thật</strong>
+              <span>Hồ bơi ngoài trời, sân tennis và nhà hàng trong khuôn viên.</span>
+            </div>
+            <div>
+              <strong>Liên hệ công khai</strong>
+              <span>Hotline, điện thoại, email và địa chỉ resort được hiển thị rõ.</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
