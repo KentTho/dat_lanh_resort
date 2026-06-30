@@ -1,0 +1,14 @@
+report/
+report/**
+.vercel/
+.env
+.env.*
+*.log
+node_modules/
+dist/
+build/
+.cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="vi" class="light" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đất Lành Resort</title>
+    <meta name="description" content="Đất Lành Resort — khu nghỉ dưỡng biển tại La Gi, Bình Thuận với không gian xanh, hồ bơi ngoài trời và 7 hạng phòng cho gia đình và cặp đôi." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="../assets/css/landing-page.css" />
+    <script src="https://unpkg.com/lucide@1.8.0/dist/umd/lucide.min.js" defer></script>
+    <script src="../assets/js/landing-page.js" defer></script>
+</head>
+<body>
+  <!-- SECTION 01 — Header -->
+  <header class="site-header" id="top">
+    <div class="header-shell">
+      <a class="brand-mark" href="#trang-chu" aria-label="Đất Lành Resort">
+        <img src="../assets/image_0_ddqa66.png" alt="Logo Đất Lành Resort" />
+      </a>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#phong-nghi">Phòng nghỉ</a>
+        <a href="#tien-ich">Tiện ích</a>
+        <a href="#thu-vien">Thư viện</a>
+        <a href="#vi-tri">Vị trí</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="hotline-link" href="tel:0912572271">
+          <i data-lucide="phone-call" aria-hidden="true"></i>
+          <span>0912.572.271</span>
+        </a>
+        <a class="cta-primary cta-compact" href="#lien-he">Đặt phòng ngay</a>
+      </div>
+      <button class="mobile-menu-button" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Điều hướng di động">
+        <a href="#trang-chu">Trang chủ</a>
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#phong-nghi">Phòng nghỉ</a>
+        <a href="#tien-ich">Tiện ích</a>
+        <a href="#thu-vien">Thư viện</a>
+        <a href="#vi-tri">Vị trí</a>
+        <a href="#lien-he">Liên hệ</a>
+        <a href="tel:0912572271">Gọi đặt phòng</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 02 — Hero -->
+    <section class="hero-section" id="trang-chu">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-palm hero-palm-left" aria-hidden="true"></div>
+      <div class="hero-palm hero-palm-right" aria-hidden="true"></div>
+      <div class="section-shell hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="hero-chip-row">
+            <span class="hero-badge">Beach Resort tại La Gi, Bình Thuận</span>
+            <span class="hero-meta">Biển, nắng, dừa và nhịp nghỉ dưỡng xanh</span>
+          </div>
+          <h1 class="hero-title text-balance">
+            Nghỉ dưỡng bên biển La Gi, giữa không gian xanh của Đất Lành.
+          </h1>
+          <p class="hero-text">
+            Một điểm dừng mềm mại cho gia đình và cặp đôi: mở cửa là gió biển, bước chân là hàng dừa,
+            ngày chậm lại giữa bungalow, hồ bơi ngoài trời và bữa ăn mang hương vị La Gi - Bình Thuận.
+          </p>
+          <div class="hero-actions">
+            <a class="cta-primary" href="#phong-nghi">Xem hạng phòng</a>
+            <a class="cta-secondary" href="tel:0912572271">Gọi đặt phòng</a>
+          </div>
+          <div class="trust-chips" aria-label="Điểm nhấn resort">
+            <span>7 hạng phòng</span>
+            <span>Gần biển</span>
+            <span>Hồ bơi ngoài trời</span>
+            <span>Phù hợp gia đình &amp; cặp đôi</span>
+          </div>
+        </div>
+
+        <div class="hero-side-stack">
+          <article class="floating-card booking-card datalanh-glass" data-reveal style="--reveal-delay: 120ms;">
+            <div class="card-topline">
+              <h2>Đặt nhanh</h2>
+              <span class="soft-pill">Tư vấn trong ngày</span>
+            </div>
+            <p class="card-text">
+              Chọn ngày nghỉ dự kiến để xem nhanh nhu cầu lưu trú, sau đó đội ngũ resort sẽ hỗ trợ xác nhận qua hotline.
+            </p>
+            <form class="booking-form" id="booking-form" novalidate>
+              <label>
+                <span>Nhận phòng</span>
+                <input type="date" name="checkin" required />
+              </label>
+              <label>
+                <span>Trả phòng</span>
+                <input type="date" name="checkout" required />
+              </label>
+              <label class="full-span">
+                <span>Số khách</span>
+                <select name="guests" required>
+                  <option value="">Chọn số khách</option>
+                  <option>2 khách</option>
+                  <option>4 khách</option>
+                  <option>6 khách</option>
+                </select>
+              </label>
+              <button class="cta-primary full-span" type="submit">Kiểm tra phòng</button>
+            </form>
+            <p class="booking-note" id="booking-note" aria-live="polite">
+              Gợi ý nhanh, không thay cho xác nhận cuối cùng qua hotline.
+            </p>
+          </article>
+
+          <article class="floating-card highlight-card datalanh-glass" data-reveal style="--reveal-delay: 220ms;">
+            <div class="highlight-visual">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Không gian phòng hướng biển gần bãi cát của Đất Lành Resort" />
+              <span class="room-badge room-badge-gold">Gần biển</span>
+            </div>
+            <div class="highlight-content">
+              <div class="card-topline">
+                <h2>Beach Front Suite Bungalow</h2>
+                <span class="soft-pill">Nổi bật</span>
+              </div>
+              <p class="room-meta-line">Hướng biển • 2 khách</p>
+              <p class="price-line">Từ 2,800,000 VNĐ/đêm</p>
+              <a class="text-link" href="#phong-nghi">Xem phòng phù hợp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="wave-scroll" aria-hidden="true">
+        <span></span>
+        <p>Cuộn để khám phá</p>
+      </div>
+    </section>
+
+    <div class="wave-band" aria-hidden="true"></div>
+
+    <!-- SECTION 03 — Resort Overview -->
+    <section class="overview-section section-shell" id="gioi-thieu">
+      <div class="overview-grid">
+        <div class="overview-visual" data-reveal>
+          <img src="../assets/image_2_faf8sm.png" alt="Lối đi giữa hàng dừa và bungalow tại Đất Lành Resort ở La Gi" />
+          <div class="overview-float datalanh-glass">
+            <strong>La Gi, Bình Thuận</strong>
+            <p>Khoảng nghỉ sáng ấm, thoáng biển, thân thiện cho chuyến đi gia đình.</p>
+          </div>
+        </div>
+        <div class="overview-copy" data-reveal style="--reveal-delay: 120ms;">
+          <div class="section-heading-row">
+            <h2 class="text-balance">Không gian nghỉ dưỡng xanh mát ngay cạnh bờ biển.</h2>
+            <span class="section-chip">Về Đất Lành Resort</span>
+          </div>
+          <p class="section-intro">
+            Đất Lành Resort mang tinh thần biển La Gi theo cách nhẹ nhàng và đáng tin cậy:
+            cây xanh phủ quanh lối đi, bungalow hòa với vườn, khoảng sân mở đón nắng sớm và nhịp sinh hoạt phù hợp cho những ngày muốn nghỉ thật chậm.
+          </p>
+          <div class="benefit-grid">
+            <article class="benefit-card">
+              <i data-lucide="trees" aria-hidden="true"></i>
+              <h3>Không gian xanh</h3>
+              <p>Lối dạo nhiều dừa và mảng xanh giúp toàn bộ trải nghiệm luôn mát mắt, thư thả.</p>
+            </article>
+            <article class="benefit-card">
+              <i data-lucide="waves" aria-hidden="true"></i>
+              <h3>Gần biển La Gi</h3>
+              <p>Vừa đủ gần để cảm nhận gió biển, vừa đủ yên để giữ cảm giác riêng tư cho kỳ nghỉ.</p>
+            </article>
+            <article class="benefit-card">
+              <i data-lucide="home" aria-hidden="true"></i>
+              <h3>Dễ chọn cho nhóm đi</h3>
+              <p>Từ phòng 2 khách đến lựa chọn gia đình 4-6 khách, thông tin được trình bày rõ ràng và dễ so sánh.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — Rooms / Accommodation -->
+    <section class="rooms-section" id="phong-nghi">
+      <div class="section-shell">
+        <div class="section-header">
+          <div>
+            <div class="section-heading-row">
+              <h2>Phòng nghỉ</h2>
+              <span class="section-chip">7 hạng phòng</span>
+            </div>
+            <p class="section-intro">
+              Chọn nhanh theo số khách, hướng nhìn và mức giá để tìm đúng nhịp nghỉ dưỡng cho chuyến đi sắp tới.
+            </p>
+          </div>
+          <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Lọc hạng phòng">
+          <button class="filter-pill is-active" type="button" data-room-filter="all" aria-pressed="true">Tất cả</button>
+          <button class="filter-pill" type="button" data-room-filter="2-khach" aria-pressed="false">2 khách</button>
+          <button class="filter-pill" type="button" data-room-filter="gia-dinh" aria-pressed="false">Gia đình</button>
+          <button class="filter-pill" type="button" data-room-filter="huong-vuon" aria-pressed="false">Hướng vườn</button>
+          <button class="filter-pill" type="button" data-room-filter="huong-bien" aria-pressed="false">Hướng biển</button>
+          <button class="filter-pill" type="button" data-room-filter="huong-song-vuon" aria-pressed="false">Hướng sông - vườn</button>
+        </div>
+
+        <div class="rooms-grid" id="room-list">
+          <article class="room-card room-card-featured" data-room-cats="all 2-khach huong-vuon" data-reveal>
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Superior Garden View với không gian nghỉ hướng vườn tại Đất Lành Resort" />
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Superior Garden View</h3>
+                <span class="soft-pill">Hướng vườn</span>
+              </div>
+              <p class="room-meta-line">2 khách • Không gian xanh dịu, dễ chọn cho kỳ nghỉ ngắn ngày.</p>
+              <p class="price-line">1,400,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card room-card-tall" data-room-cats="all 2-khach huong-vuon" data-reveal style="--reveal-delay: 60ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Green Hill với tầm nhìn vườn cây tại Đất Lành Resort" />
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Green Hill</h3>
+                <span class="soft-pill">Yên tĩnh</span>
+              </div>
+              <p class="room-meta-line">Hướng vườn • 2 khách</p>
+              <p class="price-line">1,600,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-room-cats="all 2-khach huong-song-vuon" data-reveal style="--reveal-delay: 120ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Deluxe River View Bungalow với khoảng nhìn hướng sông và vườn" />
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Deluxe River View Bungalow</h3>
+                <span class="soft-pill">Sông - vườn</span>
+              </div>
+              <p class="room-meta-line">2 khách • Cảm giác tách biệt, thoáng và dịu.</p>
+              <p class="price-line">2,400,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card" data-room-cats="all 2-khach huong-vuon" data-reveal style="--reveal-delay: 180ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Suite Garden View Bungalow hướng vườn tại Đất Lành Resort" />
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Suite Garden View Bungalow</h3>
+                <span class="soft-pill">Suite</span>
+              </div>
+              <p class="room-meta-line">Hướng vườn • 2 khách</p>
+              <p class="price-line">2,400,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card room-card-family" data-room-cats="all gia-dinh huong-vuon" data-reveal style="--reveal-delay: 240ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Deluxe Garden View Family cho gia đình tại Đất Lành Resort" />
+              <span class="room-badge">Phù hợp gia đình</span>
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Deluxe Garden View Family</h3>
+                <span class="soft-pill">4 khách</span>
+              </div>
+              <p class="room-meta-line">Hướng vườn • Không gian rộng hơn cho chuyến đi gia đình.</p>
+              <p class="price-line">2,600,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card room-card-hero" data-room-cats="all 2-khach huong-bien" data-reveal style="--reveal-delay: 300ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Beach Front Suite Bungalow gần biển tại Đất Lành Resort" />
+              <span class="room-badge room-badge-gold">Gần biển</span>
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Beach Front Suite Bungalow</h3>
+                <span class="soft-pill">Hướng biển</span>
+              </div>
+              <p class="room-meta-line">2 khách • Chạm gần hơn vào tiếng sóng và ánh nắng sáng sớm.</p>
+              <p class="price-line">2,800,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="room-card room-card-family room-card-wide" data-room-cats="all gia-dinh huong-vuon" data-reveal style="--reveal-delay: 360ms;">
+            <div class="room-card-media">
+              <img src="../assets/image_1_ciwpy9.jpg" alt="Garden View Family phù hợp nhóm 6 khách tại Đất Lành Resort" />
+              <span class="room-badge">Phù hợp gia đình</span>
+            </div>
+            <div class="room-card-body">
+              <div class="card-topline">
+                <h3>Garden View Family</h3>
+                <span class="soft-pill">6 khách</span>
+              </div>
+              <p class="room-meta-line">Hướng vườn • Lựa chọn rộng rãi cho nhóm đi đông người.</p>
+              <p class="price-line">3,200,000 VNĐ / đêm</p>
+              <div class="room-actions">
+                <a class="cta-secondary" href="#lien-he">Xem chi tiết</a>
+                <a class="text-link" href="tel:0912572271">Nhận tư vấn</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Room Matcher support -->
+    <section class="matching-section section-shell">
+      <div class="section-header">
+        <div>
+          <div class="section-heading-row">
+            <h2>Chọn phòng nhanh</h2>
+            <span class="section-chip">Bạn đi với ai?</span>
+          </div>
+          <p class="section-intro">
+            Chạm đúng nhu cầu trước, sau đó xem hạng phòng phù hợp nhất để việc đặt chỗ trên mobile trở nên nhẹ và rõ ràng hơn.
+          </p>
+        </div>
+      </div>
+
+      <div class="matcher-grid">
+        <article class="matcher-card datalanh-glass" data-reveal>
+          <button class="matcher-toggle" type="button" aria-expanded="true">
+            <span>
+              <strong>Cặp đôi</strong>
+              <small>2 khách</small>
+            </span>
+            <i data-lucide="plus" aria-hidden="true"></i>
+          </button>
+          <div class="matcher-panel is-open">
+            <p>Ưu tiên Superior Garden View, Green Hill hoặc Suite Garden View Bungalow khi muốn nghỉ yên và vừa ngân sách.</p>
+            <ul>
+              <li>Superior Garden View — từ 1,400,000 VNĐ</li>
+              <li>Green Hill — từ 1,600,000 VNĐ</li>
+              <li>Suite Garden View Bungalow — từ 2,400,000 VNĐ</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="matcher-card datalanh-glass" data-reveal style="--reveal-delay: 80ms;">
+          <button class="matcher-toggle" type="button" aria-expanded="false">
+            <span>
+              <strong>Gia đình nhỏ</strong>
+              <small>4 khách</small>
+            </span>
+            <i data-lucide="plus" aria-hidden="true"></i>
+          </button>
+          <div class="matcher-panel">
+            <p>Deluxe Garden View Family là lựa chọn gọn gàng cho gia đình 4 khách cần sự thoải mái và dễ di chuyển trong khuôn viên.</p>
+            <ul>
+              <li>Deluxe Garden View Family — 2,600,000 VNĐ</li>
+              <li>Ưu tiên tầm nhìn vườn và nhịp nghỉ nhẹ</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="matcher-card datalanh-glass" data-reveal style="--reveal-delay: 160ms;">
+          <button class="matcher-toggle" type="button" aria-expanded="false">
+            <span>
+              <strong>Nhóm đông</strong>
+              <small>6 khách</small>
+            </span>
+            <i data-lucide="plus" aria-hidden="true"></i>
+          </button>
+          <div class="matcher-panel">
+            <p>Nếu cần ở cùng nhau và vẫn giữ cảm giác nghỉ dưỡng thoáng đãng, Garden View Family là hạng phòng nên ưu tiên xem trước.</p>
+            <ul>
+              <li>Garden View Family — 3,200,000 VNĐ</li>
+              <li>Hướng vườn, hợp nhóm 6 khách</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="matcher-card datalanh-glass" data-reveal style="--reveal-delay: 240ms;">
+          <button class="matcher-toggle" type="button" aria-expanded="false">
+            <span>
+              <strong>Muốn gần biển</strong>
+              <small>Ưu tiên view</small>
+            </span>
+            <i data-lucide="plus" aria-hidden="true"></i>
+          </button>
+          <div class="matcher-panel">
+            <p>Beach Front Suite Bungalow là lựa chọn nổi bật nhất nếu mong muốn mở rèm ra là gần hơn với biển và nhịp nắng La Gi.</p>
+            <ul>
+              <li>Beach Front Suite Bungalow — 2,800,000 VNĐ</li>
+              <li>Hướng biển • 2 khách</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — Amenities -->
+    <section class="amenities-section" id="tien-ich">
+      <div class="section-shell">
+        <div class="section-header section-header-light">
+          <div>
+            <div class="section-heading-row">
+              <h2>Tiện ích</h2>
+              <span class="section-chip section-chip-light">Ngay trong khuôn viên</span>
+            </div>
+            <p class="section-intro">
+              Ba lớp trải nghiệm thật và vừa đủ: bơi thư giãn, vận động nhẹ và dùng bữa với hương vị địa phương.
+            </p>
+          </div>
+        </div>
+
+        <div class="amenity-grid">
+          <article class="amenity-card datalanh-strong-glass" data-reveal>
+            <div class="amenity-image">
+              <img src="../assets/image_3_ciwpy9.jpg" alt="Hồ bơi ngoài trời thoáng đãng tại Đất Lành Resort" />
+            </div>
+            <div class="amenity-content">
+              <div class="amenity-icon"><i data-lucide="waves-ladder" aria-hidden="true"></i></div>
+              <h3>Hồ bơi ngoài trời</h3>
+              <p>Tầm nhìn mở và nhịp thư giãn nhẹ, phù hợp cho khoảng nghỉ giữa buổi sáng và cuối chiều.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card datalanh-strong-glass" data-reveal style="--reveal-delay: 100ms;">
+            <div class="amenity-image">
+              <img src="../assets/image_4_ciwpy9.jpg" alt="Sân tennis trong khuôn viên Đất Lành Resort" />
+            </div>
+            <div class="amenity-content">
+              <div class="amenity-icon"><i data-lucide="circle-dot" aria-hidden="true"></i></div>
+              <h3>Sân Tennis</h3>
+              <p>Một nhịp vận động vừa phải cho buổi sáng nhiều nắng hoặc khi muốn đổi không khí trong ngày nghỉ.</p>
+            </div>
+          </article>
+
+          <article class="amenity-card datalanh-strong-glass" data-reveal style="--reveal-delay: 200ms;">
+            <div class="amenity-image">
+              <img src="../assets/image_5_ciwpy9.jpg" alt="Nhà hàng phục vụ món ăn và đặc sản địa phương tại Đất Lành Resort" />
+            </div>
+            <div class="amenity-content">
+              <div class="amenity-icon"><i data-lucide="utensils-crossed" aria-hidden="true"></i></div>
+              <h3>Nhà hàng địa phương</h3>
+              <p>Phục vụ món ăn và đặc sản vùng biển La Gi - Bình Thuận trong không khí ấm và gần gũi.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — Gallery / Experience -->
+    <section class="experience-section section-shell">
+      <div class="section-header">
+        <div>
+          <div class="section-heading-row">
+            <h2>Trải nghiệm gợi ý</h2>
+            <span class="section-chip">Theo nhịp nghỉ dưỡng</span>
+          </div>
+          <p class="section-intro">
+            Những khoảnh khắc nên thử khi ở Đất Lành Resort, được kể như gợi ý nghỉ ngơi thay vì hứa hẹn thêm dịch vụ ngoài dữ liệu hiện có.
+          </p>
+        </div>
+      </div>
+
+      <div class="experience-stack">
+        <article class="experience-block" data-reveal>
+          <div class="experience-media">
+            <img src="../assets/image_2_faf8sm.png" alt="Khung cảnh biển và hàng dừa La Gi gần Đất Lành Resort" />
+          </div>
+          <div class="experience-copy">
+            <h3>Dạo biển La Gi</h3>
+            <p>Bắt đầu ngày với gió biển sớm, ánh sáng dịu và cảm giác bình yên rất riêng của bờ biển Bình Thuận.</p>
+          </div>
+        </article>
+
+        <article class="experience-block is-reverse" data-reveal style="--reveal-delay: 100ms;">
+          <div class="experience-media experience-placeholder">
+            <div class="placeholder-label">
+              <i data-lucide="palmtree" aria-hidden="true"></i>
+              <strong>Giữa vườn dừa</strong>
+              <span>Khung hình dạo bộ dưới tán dừa cần bổ sung thêm ảnh thực</span>
+            </div>
+          </div>
+          <div class="experience-copy">
+            <h3>Giữa vườn dừa</h3>
+            <p>Dành một buổi chiều chỉ để đi chậm qua lối vườn, nghe tiếng lá xao và để tâm trạng trôi nhẹ hơn.</p>
+          </div>
+        </article>
+
+        <article class="experience-block" data-reveal style="--reveal-delay: 200ms;">
+          <div class="experience-media">
+            <img src="../assets/image_3_ciwpy9.jpg" alt="Khoảng thư giãn bên hồ bơi ngoài trời của resort" />
+          </div>
+          <div class="experience-copy">
+            <h3>Thư giãn bên hồ bơi</h3>
+            <p>Một khoảng dừng dễ chịu cho gia đình hoặc cặp đôi khi muốn giữ ngày nghỉ nhẹ, không quá vội.</p>
+          </div>
+        </article>
+
+        <article class="experience-block is-reverse" data-reveal style="--reveal-delay: 300ms;">
+          <div class="experience-media">
+            <img src="../assets/image_5_ciwpy9.jpg" alt="Bữa ăn địa phương vùng biển La Gi tại nhà hàng resort" />
+          </div>
+          <div class="experience-copy">
+            <h3>Dùng bữa địa phương</h3>
+            <p>Kết ngày bằng bữa tối ấm vị biển, vừa đủ để chuyến đi mang theo dấu ấn của La Gi thay vì chỉ là một nơi nghỉ qua đêm.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery continuation -->
+    <section class="gallery-section" id="thu-vien">
+      <div class="section-shell">
+        <div class="section-header">
+          <div>
+            <div class="section-heading-row">
+              <h2>Thư viện hình ảnh</h2>
+              <span class="section-chip">Masonry editorial</span>
+            </div>
+            <p class="section-intro">
+              Hình ảnh thật được ưu tiên tối đa; các ô còn thiếu được thay bằng block định hướng rõ ràng để giữ nhịp trình bày sang và sạch.
+            </p>
+          </div>
+          <a class="text-link" href="#lien-he">Xem thêm hình ảnh</a>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Lọc thư viện">
+          <button class="filter-pill is-active" type="button" data-gallery-filter="all" aria-pressed="true">Tất cả</button>
+          <button class="filter-pill" type="button" data-gallery-filter="phong" aria-pressed="false">Phòng nghỉ</button>
+          <button class="filter-pill" type="button" data-gallery-filter="bien" aria-pressed="false">Bãi biển</button>
+          <button class="filter-pill" type="button" data-gallery-filter="pool" aria-pressed="false">Hồ bơi</button>
+          <button class="filter-pill" type="button" data-gallery-filter="restaurant" aria-pressed="false">Nhà hàng</button>
+          <button class="filter-pill" type="button" data-gallery-filter="green" aria-pressed="false">Không gian xanh</button>
+        </div>
+
+        <div class="gallery-masonry" id="gallery-list">
+          <article class="gallery-tile" data-gallery-cats="all phong green" data-reveal>
+            <img src="../assets/image_1_ciwpy9.jpg" alt="Không gian phòng nghỉ hướng vườn tại Đất Lành Resort" />
+            <div class="gallery-caption">
+              <strong>Phòng nghỉ hướng vườn</strong>
+            </div>
+          </article>
+
+          <article class="gallery-tile" data-gallery-cats="all bien green" data-reveal style="--reveal-delay: 80ms;">
+            <img src="../assets/image_2_faf8sm.png" alt="Khung cảnh biển và lối đi xanh tại resort ở La Gi" />
+            <div class="gallery-caption">
+              <strong>Biển &amp; hàng dừa</strong>
+            </div>
+          </article>
+
+          <article class="gallery-tile" data-gallery-cats="all pool" data-reveal style="--reveal-delay: 120ms;">
+            <img src="../assets/image_3_ciwpy9.jpg" alt="Hồ bơi ngoài trời của Đất Lành Resort" />
+            <div class="gallery-caption">
+              <strong>Hồ bơi ngoài trời</strong>
+            </div>
+          </article>
+
+          <article class="gallery-tile" data-gallery-cats="all restaurant" data-reveal style="--reveal-delay: 160ms;">
+            <img src="../assets/image_5_ciwpy9.jpg" alt="Không gian nhà hàng tại Đất Lành Resort" />
+            <div class="gallery-caption">
+              <strong>Nhà hàng địa phương</strong>
+            </div>
+          </article>
+
+          <article class="gallery-tile gallery-placeholder" data-gallery-cats="all bien" data-reveal style="--reveal-delay: 200ms;">
+            <div class="placeholder-label">
+              <i data-lucide="sun-medium" aria-hidden="true"></i>
+              <strong>Bãi biển gần resort</strong>
+              <span>Cần bổ sung ảnh cận bờ biển La Gi vào buổi sáng hoặc chiều muộn</span>
+            </div>
+          </article>
+
+          <article class="gallery-tile gallery-placeholder" data-gallery-cats="all green" data-reveal style="--reveal-delay: 240ms;">
+            <div class="placeholder-label">
+              <i data-lucide="leaf" aria-hidden="true"></i>
+              <strong>Không gian xanh</strong>
+              <span>Cần thêm ảnh lối dạo, tán dừa và khu vườn để hoàn thiện storytelling</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-footer">
+          <a class="cta-secondary" href="#lien-he">Xem thêm hình ảnh</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — Location / Contact -->
+    <section class="location-section section-shell" id="vi-tri">
+      <div class="section-header">
+        <div>
+          <div class="section-heading-row">
+            <h2>Vị trí &amp; liên hệ</h2>
+            <span class="section-chip">La Gi, Bình Thuận</span>
+          </div>
+          <p class="section-intro">
+            Từ cảm xúc nghỉ dưỡng đến hành động đặt phòng chỉ còn một chạm: xem vị trí, gọi hotline hoặc nhận tư vấn trực tiếp.
+          </p>
+        </div>
+      </div>
+
+      <div class="location-grid">
+        <article class="map-card" data-reveal>
+          <div class="map-surface">
+            <div class="map-glow"></div>
+            <div class="map-grid"></div>
+            <div class="map-route"></div>
+            <div class="map-marker">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span>Đất Lành Resort</span>
+            </div>
+            <div class="map-note">Lý Thái Tổ, Hiệp Tiến, Tân Tiến, Lagi, Bình Thuận</div>
+          </div>
+        </article>
+
+        <article class="contact-card datalanh-strong-glass" id="lien-he" data-reveal style="--reveal-delay: 120ms;">
+          <div class="card-topline">
+            <h3>Liên hệ trực tiếp</h3>
+            <span class="soft-pill">Phản hồi nhanh</span>
+          </div>
+          <ul class="contact-list">
+            <li>
+              <i data-lucide="map-pinned" aria-hidden="true"></i>
+              <span>Lý Thái Tổ, Hiệp Tiến, Tân Tiến, Lagi, Bình Thuận, Việt Nam</span>
+            </li>
+            <li>
+              <i data-lucide="phone-call" aria-hidden="true"></i>
+              <a href="tel:0912572271">Hotline: 0912.572.271</a>
+            </li>
+            <li>
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <a href="tel:+842526263333">Điện thoại: (84-252) 6263333</a>
+            </li>
+            <li>
+              <i data-lucide="mail" aria-hidden="true"></i>
+              <a href="mailto:info@datlanhresort.vn">info@datlanhresort.vn</a>
+            </li>
+          </ul>
+          <div class="contact-actions">
+            <a class="cta-primary" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%90%E1%BA%A5t%20L%C3%A0nh%20Resort%20L%C3%BD%20Th%C3%A1i%20T%E1%BB%95%20Hi%E1%BB%87p%20Ti%E1%BA%BFn%20T%C3%A2n%20Ti%E1%BA%BFn%20Lagi%20B%C3%ACnh%20Thu%E1%BA%ADn" target="_blank" rel="noreferrer">Chỉ đường</a>
+            <a class="cta-secondary" href="tel:0912572271">Gọi ngay</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ support -->
+    <section class="faq-section">
+      <div class="section-shell">
+        <div class="section-header">
+          <div>
+            <div class="section-heading-row">
+              <h2>FAQ</h2>
+              <span class="section-chip">Giải đáp nhanh</span>
+            </div>
+            <p class="section-intro">
+              Những câu hỏi thường gặp giúp khách xem nhanh thông tin cốt lõi trước khi gọi đặt phòng.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item" data-reveal>
+            <button class="faq-question" type="button" aria-expanded="true">
+              <span>Resort nằm ở đâu?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer is-open">
+              <p>Đất Lành Resort nằm tại Lý Thái Tổ, Hiệp Tiến, Tân Tiến, Lagi, Bình Thuận, Việt Nam.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 60ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Có những hạng phòng nào?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Resort hiện giới thiệu 7 hạng phòng, từ lựa chọn 2 khách đến phòng gia đình 4-6 khách với các hướng nhìn khác nhau.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 120ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Giá phòng từ bao nhiêu?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Giá phòng bắt đầu từ 1,400,000 VNĐ mỗi đêm và tăng theo hạng phòng, sức chứa và vị trí gần biển.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 180ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Phù hợp cho ai?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Đất Lành Resort phù hợp cho cặp đôi muốn nghỉ yên, gia đình cần không gian xanh và nhóm bạn nhỏ cần lựa chọn ở cùng nhau.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 240ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Có tiện ích gì tại resort?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Resort có hồ bơi ngoài trời, sân Tennis và nhà hàng phục vụ món ăn cùng đặc sản địa phương vùng biển La Gi - Bình Thuận.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 300ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Làm sao để đặt phòng nhanh?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Bạn có thể gọi hotline 0912.572.271 để được tư vấn nhanh hoặc xem trước hạng phòng phù hợp ngay trên trang này.</p>
+            </div>
+          </article>
+
+          <article class="faq-item" data-reveal style="--reveal-delay: 360ms;">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Muốn xem đường đi thì làm sao?</span>
+              <i data-lucide="plus" aria-hidden="true"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Chọn nút “Chỉ đường” ở khu vực liên hệ để mở Google Maps với địa chỉ của Đất Lành Resort.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — Final CTA -->
+    <section class="final-cta-section" id="cta-cuoi">
+      <div class="cta-marquee" aria-label="Điểm nhấn đặt phòng Đất Lành Resort">
+        <div class="cta-marquee__track">
+          <span class="cta-marquee__item">Đất Lành Resort tại La Gi</span>
+          <span class="cta-marquee__item">7 hạng phòng dễ chọn</span>
+          <span class="cta-marquee__item">Hồ bơi, sân tennis, nhà hàng</span>
+          <span class="cta-marquee__item"><a href="tel:0912572271">Hotline 0912.572.271</a></span>
+        </div>
+      </div>
+      <div class="section-shell">
+        <div class="final-cta-panel datalanh-strong-glass" data-reveal>
+          <div class="final-cta-copy">
+            <div class="section-heading-row">
+              <h2 class="text-balance">Sẵn sàng cho một kỳ nghỉ bên biển La Gi?</h2>
+              <span class="section-chip section-chip-light">Hotline luôn sẵn</span>
+            </div>
+            <p>
+              Khi đã chọn được không khí mình muốn ở, bước tiếp theo chỉ còn là gọi để chốt nhanh hạng phòng phù hợp, giữ nhịp nghỉ dưỡng thật nhẹ và đúng nhu cầu.
+            </p>
+            <div class="final-cta-actions">
+              <a class="cta-primary" href="tel:0912572271">Gọi đặt phòng</a>
+              <a class="cta-secondary" href="#phong-nghi">Xem lại hạng phòng</a>
+            </div>
+            <p class="final-hotline">Hotline đặt phòng: <a href="tel:0912572271">0912.572.271</a></p>
+          </div>
+          <aside class="review-note">
+            <div class="review-block">
+              <strong>Bước tiếp theo nên làm gì?</strong>
+              <p>Bước tiếp theo là review bản thiết kế, kiểm tra màu sắc/logo/CTA/mobile/animation, sau đó mới viết prompt chỉnh sửa chi tiết từng section nếu cần.</p>
+            </div>
+            <div class="review-block">
+              <strong>Mục tiêu của bước tiếp theo là gì?</strong>
+              <p>Mục tiêu là chốt được UI direction cuối cùng trước khi chuyển sang code, tránh code khi thiết kế còn mơ hồ.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 09 — Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/image_0_ddqa66.png" alt="Logo Đất Lành Resort ở chân trang" />
+        <p>
+          Khu nghỉ dưỡng biển tại La Gi với tinh thần xanh, sáng, nhẹ và thân thiện cho kỳ nghỉ gia đình hoặc cặp đôi.
+        </p>
+      </div>
+      <div>
+        <h3>Liên kết nhanh</h3>
+        <ul>
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#phong-nghi">Phòng nghỉ</a></li>
+          <li><a href="#tien-ich">Tiện ích</a></li>
+          <li><a href="#thu-vien">Thư viện</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tiện ích thật</h3>
+        <ul>
+          <li>Hồ bơi ngoài trời</li>
+          <li>Sân Tennis</li>
+          <li>Nhà hàng địa phương</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Liên hệ</h3>
+        <ul>
+          <li><a href="tel:0912572271">0912.572.271</a></li>
+          <li><a href="tel:+842526263333">(84-252) 6263333</a></li>
+          <li><a href="mailto:info@datlanhresort.vn">info@datlanhresort.vn</a></li>
+          <li class="footer-socials">
+            <span>Facebook</span>
+            <span>Instagram</span>
+            <span>TikTok</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Đất Lành Resort. All rights reserved.
+    </div>
+  </footer>
+
+  <div class="mobile-quick-actions" aria-label="Tác vụ nhanh">
+    <a href="tel:0912572271">
+      <i data-lucide="phone-call" aria-hidden="true"></i>
+      <span>Gọi ngay</span>
+    </a>
+    <a href="#phong-nghi">
+      <i data-lucide="bed-double" aria-hidden="true"></i>
+      <span>Xem phòng</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=%C4%90%E1%BA%A5t%20L%C3%A0nh%20Resort%20L%C3%BD%20Th%C3%A1i%20T%E1%BB%95%20Hi%E1%BB%87p%20Ti%E1%BA%BFn%20T%C3%A2n%20Ti%E1%BA%BFn%20Lagi%20B%C3%ACnh%20Thu%E1%BA%ADn" target="_blank" rel="noreferrer">
+      <i data-lucide="map-pinned" aria-hidden="true"></i>
+      <span>Chỉ đường</span>
+    </a>
+  </div>
+
+
+  <!-- Scripts: gộp vào ../assets/js/landing-page.js (defer, ở <head>) -->
+</body>
+</html>
